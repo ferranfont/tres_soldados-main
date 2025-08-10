@@ -76,14 +76,15 @@ def plot_chart_atr_regression(
     # --- 2. Creación de la Figura y Trazos ---
     fig = make_subplots(rows=2, cols=1, shared_xaxes=True, specs=[[{"secondary_y": True}], [{}]], row_heights=[0.75, 0.25])
     
-
+    '''
     print("data.index tz:", getattr(df.index, "tz", None), "dtype:", getattr(df.index, "dtype", None))
     if isinstance(trades_df, pd.DataFrame) and not trades_df.empty:
         print("entry_time head:", trades_df["entry_time"].head())
         print("exit_time  head:", trades_df["exit_time"].head())
         print("entry_time raw dtype:", trades_df["entry_time"].dtype)
         print("exit_time  raw dtype:", trades_df["exit_time"].dtype)
-
+    '''
+    
 
     # ... (Todo el código de `fig.add_trace` para el precio, ATRs, regresión, trades y volumen es correcto y no necesita cambios) ...
     fig.add_trace(go.Scatter(x=data.index, y=data[price_col], mode="lines", name="Precio (Close)", line=dict(width=2, color=line_color)), row=1, col=1, secondary_y=False)

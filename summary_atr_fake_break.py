@@ -8,7 +8,7 @@ import webbrowser
 
 # ===== CONFIG =====
 TRADES_CSV = "outputs/tracking_record_reg_bands_trades.csv"
-INITIAL_CAPITAL = 0 # capital inicial en USD
+INITIAL_CAPITAL = 1000# capital inicial en USD
 RISK_FREE_RATE = 0.02    # 2% anual
 
 # ===== LOAD =====
@@ -68,8 +68,8 @@ summary = pd.DataFrame({
     ]
 })
 
-print("\n📊 SUMMARY RATIOS DEL SISTEMA")
-print('=================================== ')
+print("\n📊 SUMMARY RATIOS DEL SISTEMA (sobre tabla: Tracking Record)")
+print('============================================================ ')
 print(summary.to_string(index=False),"\n")
 
 # ===== PLOT EQUITY CURVE =====

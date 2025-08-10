@@ -197,7 +197,8 @@ def run_backtest_reg_bands():
     os.makedirs(os.path.dirname(TRADES_CSV_OUT), exist_ok=True)
     trades_df.to_csv(TRADES_CSV_OUT, index=False)
     print(f"💾 Trades saved to: {TRADES_CSV_OUT}")
-    print("\n📊 Summary Table:")
+    print("\n📊 Summary Trading Table:")
+    print("==========================================")
     print(summary_df.to_string(index=False))
-
+    print("==========================================\n")
     return trades_df, summary_df

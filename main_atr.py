@@ -93,7 +93,7 @@ print(f"Grados normalizados (escala visual): {pendiente_grados_norm}°\n")
 df["reg03_fit"] = df_with_fit["reg03_fit"]
 
 # Optional: print only the rows that have regression values
-print(df[df["reg03_fit"].notna()][["close", "reg03_fit"]])
+#print(df[df["reg03_fit"].notna()][["close", "reg03_fit"]])
 
 # Or save just those rows to CSV for inspection
 df[df["reg03_fit"].notna()][["close", "reg03_fit"]].to_csv("outputs/regression_segments.csv")
